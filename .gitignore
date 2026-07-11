@@ -1,0 +1,31 @@
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Build configurations
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# NuGet packages
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# Runtime-generated files
+highscore.txt
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
